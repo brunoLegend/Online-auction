@@ -1,16 +1,24 @@
 # Online Auction — database project
 
-A database coursework project that models an online auction. Project implementation files and diagrams are collected in `projetoBD/`.
+A coursework project that models an online auction. The repository includes database diagrams and implementation material under `projetoBD/`.
+
+## Data model
+
+The conceptual and physical database diagrams are included below. They provide a quick overview of the domain model and its database representation.
+
+### Conceptual model
+
+![Online auction conceptual database model](projetoBD/Diagramas/Conceptual.png)
+
+### Physical model
+
+![Online auction physical database model](projetoBD/Diagramas/Physical.png)
 
 ## Repository contents
 
-- `projetoBD/` — project source/materials
-- `projetoBD/Diagramas/` — database and system diagrams
+- `projetoBD/` — project files
+- `projetoBD/Diagramas/` — conceptual and physical models
 
-## Getting started
+## Takeaway
 
-Review the project files and diagrams to understand the data model and implementation. Follow any setup instructions in the project directory; this repository-level README does not assume a database engine or runtime that is not documented here.
-
-## Status
-
-Academic database project.
+Keeping the conceptual model separate from the physical schema makes the design easier to review: first describe the auction domain, then map that design to database structures. See the diagrams and project files for the exact entities and relationships.
